@@ -565,6 +565,14 @@ nav > ul:last-of-type {
 .edu-title { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 0.9rem; color: var(--paper); }
 .edu-sub { font-size: 0.8rem; color: var(--amber); margin-top: 2px; }
 .edu-dates { font-family: 'DM Mono', monospace; font-size: 0.72rem; color: var(--slate); margin-top: 3px; }
+.edu-web a {
+  font-size: 0.75rem;
+  color: var(--slate);
+  text-decoration: none;
+}
+.edu-web a:hover {
+  color: var(--amber);
+}
 
 /* ─────────────────────────────────────────────────────────────────── IDIOMAS */
 #idiomas { padding: 110px 52px; background: var(--ink2); }

@@ -1,9 +1,9 @@
 // ─────────────────────────────────────────────────────────────────── TYPEWRITER EFFECT
 const phrases = [
   'Desarrollador Web Full-Stack',
-  'Técnico de Automoción',
-  'Apasionado por el código',
-  'Solucionador de problemas'
+  'Estudiante de Ciberseguridad',
+  'Solucionador de problemas',
+  'Técnico de Diagnóstico'
 ];
 
 let phraseIndex = 0;
